@@ -1,0 +1,130 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-bg-main: #09182b;
+  --color-bg-secondary: #0d1d32;
+  --color-text-primary: #e8eef9;
+  --color-text-secondary: #a0adc2;
+  --color-accent-turquoise: #54e5d0;
+  --color-accent-blue: #5596ff;
+
+  --font-manrope: "Manrope";
+  --font-nunito-sans: "Nunito Sans";
+  --font-ibm-plex-mono: "IBM Plex Mono";
+  --font-heading: var(--font-manrope), system-ui, sans-serif;
+  --font-body: var(--font-nunito-sans), system-ui, sans-serif;
+  --font-mono: var(--font-ibm-plex-mono), ui-monospace, monospace;
+}
+
+:root {
+  color-scheme: dark;
+  --bg-main: #09182b;
+  --bg-secondary: #0d1d32;
+  --text-primary: #e8eef9;
+  --text-secondary: #a0adc2;
+  --accent-turquoise: #54e5d0;
+  --accent-blue: #5596ff;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--bg-main);
+  color: var(--text-primary);
+  overflow-x: clip;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+body {
+  background-color: var(--bg-main);
+  color: var(--text-primary);
+  font-family: var(--font-body);
+  line-height: 1.7;
+  overflow-x: clip;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1,
+h2,
+h3,
+h4,
+.font-heading {
+  font-family: var(--font-heading);
+}
+
+.font-mono-tech {
+  font-family: var(--font-mono);
+}
+
+/* Subtle editorial grid backdrop for depth without visual clutter */
+.editorial-grid {
+  background-image:
+    linear-gradient(to right, rgba(84, 229, 208, 0.035) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(85, 150, 255, 0.03) 1px, transparent 1px);
+  background-size: 72px 72px;
+}
+
+/* Smooth focus rings for keyboard navigation */
+:focus-visible {
+  outline: 2px solid #54e5d0;
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+/* Subtle scroll reveal animation */
+.reveal {
+  opacity: 0;
+  transform: translateY(18px);
+  transition:
+    opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* Custom selection styling */
+::selection {
+  background-color: rgba(84, 229, 208, 0.22);
+  color: #e8eef9;
+}
+
+/* Subtle scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #09182b;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(160, 173, 194, 0.25);
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(84, 229, 208, 0.45);
+}
