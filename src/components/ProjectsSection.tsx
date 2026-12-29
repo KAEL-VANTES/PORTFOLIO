@@ -34,8 +34,8 @@ export function ProjectsSection() {
               >
                 <div className="aspect-video w-full border-b border-[#E8EEF9]/8 bg-[#09182B]" />
                 <div className="flex-1 p-6" />
-                <span className="pointer-events-none absolute inset-0 flex items-center justify-center px-6 text-center font-heading text-[15px] font-medium text-[#E8EEF9] opacity-0 transition-opacity duration-300 group-hover:opacity-100">
-                  I didn&apos;t publish any projects yet
+                <span className="pointer-events-none absolute inset-0 flex items-center justify-center px-6 text-center font-heading text-[15px] font-medium leading-relaxed text-[#E8EEF9] sm:opacity-0 sm:transition-opacity sm:duration-300 sm:group-hover:opacity-100">
+                  Currently building and refining my first featured full-stack application, launching soon.
                 </span>
               </article>
             </Reveal>
