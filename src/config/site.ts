@@ -4,6 +4,20 @@
  * Replace empty placeholder values with your real contact details and endpoints.
  * Do not commit private secrets to client-side config.
  */
+export const BASE_PATH = "/PORTFOLIO";
+
+export function withBasePath(assetPath: string): string {
+  if (
+    assetPath.startsWith(BASE_PATH) ||
+    assetPath.startsWith("http://") ||
+    assetPath.startsWith("https://")
+  ) {
+    return assetPath;
+  }
+
+  return `${BASE_PATH}${assetPath.startsWith("/") ? assetPath : `/${assetPath}`}`;
+}
+
 export const SITE_CONFIG = {
   brandName: "KAEL VANTES",
   fullName: "Mohamed Cabdi",

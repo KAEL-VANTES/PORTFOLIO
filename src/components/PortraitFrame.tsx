@@ -1,5 +1,5 @@
 import Image from "next/image";
-import { SITE_CONFIG } from "@/config/site";
+import { SITE_CONFIG, withBasePath } from "@/config/site";
 
 interface PortraitFrameProps {
   exists: boolean;
@@ -26,7 +26,7 @@ export function PortraitFrame({ exists, variant }: PortraitFrameProps) {
       >
         {exists ? (
           <Image
-            src={portraitSrc}
+            src={withBasePath(portraitSrc)}
             alt={SITE_CONFIG.portraitAlt}
             fill
             sizes="(max-width: 640px) 300px, (max-width: 1024px) 350px, 380px"

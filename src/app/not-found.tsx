@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { withBasePath } from "@/config/site";
 
 export default function NotFound() {
   return (
@@ -11,7 +12,7 @@ export default function NotFound() {
           Page not found
         </h1>
         <Link
-          href="/"
+          href={withBasePath("/")}
           className="mt-7 inline-flex rounded-lg bg-[#54E5D0] px-5 py-3 font-heading text-sm font-medium text-[#09182B]"
         >
           Back to portfolio
