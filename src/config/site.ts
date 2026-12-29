@@ -4,7 +4,8 @@
  * Replace empty placeholder values with your real contact details and endpoints.
  * Do not commit private secrets to client-side config.
  */
-export const BASE_PATH = "/PORTFOLIO";
+export const BASE_PATH =
+  process.env.NEXT_PUBLIC_GITHUB_PAGES === "true" ? "/PORTFOLIO" : "";
 
 export function withBasePath(assetPath: string): string {
   if (
