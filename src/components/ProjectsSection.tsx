@@ -29,7 +29,7 @@ export function ProjectsSection() {
           {PROJECTS.map((project, idx) => (
             <Reveal key={project.number} delayMs={(idx % 3) * 80}>
               <article
-                aria-label="I didn't publish any projects yet"
+                aria-label="Currently building and refining my first featured full-stack application, launching soon"
                 className="group relative flex h-full min-h-[430px] flex-col overflow-hidden rounded-2xl border border-[#E8EEF9]/10 bg-[#0D1D32]"
               >
                 <div className="aspect-video w-full border-b border-[#E8EEF9]/8 bg-[#09182B]" />
