@@ -27,9 +27,9 @@ export function AboutSection({ portraitExists }: { portraitExists: boolean }) {
           <Reveal className="max-w-[60ch]">
             <div className="space-y-5 text-[16px] leading-[1.82] text-[#A0ADC2] sm:text-[16.5px]">
               <p>
-                I&apos;m currently a full stack developer and i can built apps too,
-                still i am learning I&apos;m working toward becoming a professional
-                software engineer.
+                I&apos;m a full stack developer who enjoys building applications
+                and continuing to improve my skills while working toward becoming
+                a professional software engineer.
               </p>
               <p>
                 My journey began with web development, where I developed
@@ -37,13 +37,12 @@ export function AboutSection({ portraitExists }: { portraitExists: boolean }) {
                 Node.js.
               </p>
               <p>
-                I&apos;m growing and i love building things and solving problems
-                specially the hard one because i love taking challenge
+                I enjoy building practical solutions and solving challenging
+                problems. Difficult projects help me grow and improve as a developer.
               </p>
               <p>
-                In my free time instead of playing games i am learning a game
-                development because there is no game i feeling satisfied playing
-                it.
+                In my free time, I learn game development because I want to create
+                the kind of games that I feel are missing as a player.
               </p>
             </div>
 

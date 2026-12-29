@@ -21,13 +21,13 @@ export function withBasePath(assetPath: string): string {
 
 export const SITE_CONFIG = {
   brandName: "KAEL VANTES",
-  fullName: "Mohamed Cabdi",
+  fullName: "Kael Vantes",
   roleLabel: "KAEL VANTES / DEVELOPER",
   professionalTitle: "Full Stack Developer · Aspiring Software Engineer",
   siteUrl: "", // Optional: set your deployed domain, e.g. "https://kaelvantes.dev"
   heroPortraitSrc: "/images/hero-portrait-final.jpg",
   aboutPortraitSrc: "/images/about-portrait-new.png",
-  portraitAlt: "Portrait of Mohamed Cabdi (Kael Vantes)",
+  portraitAlt: "Portrait of Kael Vantes",
 
   socials: {
     linkedinUrl: "https://www.linkedin.com/in/mohamet-cabdi-8160603b1/",

@@ -5,10 +5,10 @@ import { SITE_CONFIG } from "@/config/site";
 export const metadata: Metadata = {
   title: "Kael Vantes",
   description:
-    "Personal portfolio of Mohamed Cabdi (KAEL VANTES), a web developer and aspiring software engineer turning ideas into digital experiences.",
+    "Personal portfolio of Kael Vantes, a web developer and aspiring software engineer turning ideas into digital experiences.",
   keywords: [
     "KAEL VANTES",
-    "Mohamed Cabdi",
+    "Kael Vantes",
     "Web Developer",
     "Aspiring Software Engineer",
     "JavaScript",
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: `${SITE_CONFIG.brandName} — Turning Ideas Into Digital Experiences`,
     description:
-      "I'm Mohamed Cabdi, a developer passionate about engineering digital experiences, solving problems, and transforming ambitious ideas into functional products.",
+      "I'm Kael Vantes, a developer passionate about engineering digital experiences, solving problems, and transforming ambitious ideas into functional products.",
     type: "website",
   },
   robots: {

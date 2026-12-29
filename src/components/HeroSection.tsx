@@ -43,7 +43,7 @@ export function HeroSection({ portraitExists }: { portraitExists: boolean }) {
           </Reveal>
 
           <p className="mt-7 max-w-[54ch] text-[16.5px] leading-[1.8] text-[#A0ADC2] sm:text-[17.5px]">
-            My name is Mohamed Abdi, a full stack developer in Somalia.
+            My name is Kael Vantes, a full stack developer in Somalia.
             Currently, I&apos;m passionate about digital experiences and solving
             problems.
           </p>

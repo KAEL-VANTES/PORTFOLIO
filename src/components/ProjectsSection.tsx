@@ -25,7 +25,7 @@ export function ProjectsSection() {
           </div>
         </Reveal>
 
-        <div className="grid gap-7 md:grid-cols-2 lg:grid-cols-3">
+        <div className="mx-auto grid max-w-sm gap-7">
           {PROJECTS.map((project, idx) => (
             <Reveal key={project.number} delayMs={(idx % 3) * 80}>
               <article
