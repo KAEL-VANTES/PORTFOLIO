@@ -30,7 +30,7 @@ export const SITE_CONFIG = {
   portraitAlt: "Portrait of Kael Vantes",
 
   socials: {
-    linkedinUrl: "https://www.linkedin.com/in/mohamet-cabdi-8160603b1/",
+    linkedinUrl: "https://www.linkedin.com/in/kael-vantes",
     githubUrl: "https://github.com/KAEL-VANTES",
     email: "kaelvantes@gmail.com",
     whatsappNumber: "252637705115",
